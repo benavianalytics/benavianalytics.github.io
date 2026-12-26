@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exemplo de dashboard de vendas | Benavi Analytics</title>
+<meta name="description" content="Exemplo interativo de dashboard de vendas: vendas e metas, regiões, funil e linhas de produto. Todos os dados são inventados.">
+<link rel="canonical" href="https://benavianalytics.com/pt/exemplo-vendas/">
+<link rel="alternate" hreflang="en" href="https://benavianalytics.com/sales-example/">
+<link rel="alternate" hreflang="pt-BR" href="https://benavianalytics.com/pt/exemplo-vendas/">
+<meta property="og:title" content="Exemplo de dashboard de vendas | Benavi Analytics">
+<meta property="og:description" content="Exemplo interativo de dashboard de vendas: vendas e metas, regiões, funil e linhas de produto. Todos os dados são inventados.">
+<meta property="og:image" content="https://benavianalytics.com/sales-pt.jpg">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/sales.css">
+</head>
+<body>
+<header class="wrap top">
+  <a class="logo" href="../"><img src="../../assets/benavi-logo.png" width="684" height="262" alt="Benavi Analytics"></a>
+  <nav aria-label="Principal"><a href="../">Voltar ao site</a></nav>
+  <div class="lang" role="group" aria-label="Idioma"><a href="../../sales-example/" hreflang="en" lang="en">EN</a><span aria-current="page">PT</span></div>
+</header>
+
+<main>
+  <section class="wrap intro">
+    <h1>Veja suas vendas, metas e funil em uma só página</h1>
+    <p>Escolha uma região para ver como ela foi no ano. Este é um exemplo interativo com dados inventados, feito para a web. Os projetos dos clientes são entregues em Power BI.</p>
+  </section>
+
+  <div class="wrap">
+    <div class="board" id="board">
+      <div class="bar-top"><span id="filter-label">Região</span><div class="filter" id="filter" role="group" aria-labelledby="filter-label"></div></div>
+      <h2 id="finding" aria-live="polite"></h2>
+      <p id="note"></p>
+      <noscript>Ative o JavaScript para ver o dashboard.</noscript>
+      <div class="tiles" id="tiles"></div>
+      <div class="charts">
+        <section>
+          <h3 id="months-title">Vendas e meta por mês, em R$ mil</h3>
+          <div class="key"><span><i></i>Vendas</span><span><b></b>Meta</span></div>
+          <div class="months" id="months"></div>
+        </section>
+        <section>
+          <h3>Vendas por região</h3>
+          <div class="key"><span><i></i>Vendas</span><span><b></b>Meta</span></div>
+          <div class="rows" id="regions"></div>
+        </section>
+        <section>
+          <h3>Funil de vendas, em número de oportunidades</h3>
+          <div class="rows" id="funnel"></div>
+        </section>
+        <section>
+          <h3>Vendas por linha de produto</h3>
+          <div class="rows" id="lines"></div>
+        </section>
+      </div>
+      <details>
+        <summary>Ver os números por mês em uma tabela</summary>
+        <table id="table"></table>
+      </details>
+      <div class="tip" id="tip" role="status" hidden></div>
+    </div>
+  </div>
+
+  <section class="wrap answers">
+    <div><h3>Estamos na meta?</h3><p>Vendas e meta lado a lado, por mês e por região.</p></div>
+    <div><h3>Onde perdemos negócios?</h3><p>Quantas oportunidades passam de uma etapa para a outra.</p></div>
+    <div><h3>O que traz mais receita?</h3><p>Vendas por linha de produto, no total ou em cada região.</p></div>
+  </section>
+
+  <section class="end">
+    <div class="wrap">
+      <h2>Quer ver os seus números assim?</h2>
+      <div>
+        <p>Conte quais perguntas de vendas você precisa responder e onde seus dados estão hoje.</p>
+        <a class="mail" href="mailto:contact@benavianalytics.com">contact@benavianalytics.com</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Benavi Analytics</span><span>Atendimento em português e inglês</span></div></footer>
+<script src="../../assets/sales.js"></script>
+</body>
+</html>

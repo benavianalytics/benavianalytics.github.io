@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Example sales dashboard | Benavi Analytics</title>
+<meta name="description" content="An interactive example of a sales dashboard: sales against target, regions, sales funnel and product lines. All data is invented.">
+<link rel="canonical" href="https://benavianalytics.com/sales-example/">
+<link rel="alternate" hreflang="en" href="https://benavianalytics.com/sales-example/">
+<link rel="alternate" hreflang="pt-BR" href="https://benavianalytics.com/pt/exemplo-vendas/">
+<meta property="og:title" content="Example sales dashboard | Benavi Analytics">
+<meta property="og:description" content="An interactive example of a sales dashboard: sales against target, regions, sales funnel and product lines. All data is invented.">
+<meta property="og:image" content="https://benavianalytics.com/sales.jpg">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/sales.css">
+</head>
+<body>
+<header class="wrap top">
+  <a class="logo" href="../"><img src="../assets/benavi-logo.png" width="684" height="262" alt="Benavi Analytics"></a>
+  <nav aria-label="Main"><a href="../">Back to the site</a></nav>
+  <div class="lang" role="group" aria-label="Language"><span aria-current="page">EN</span><a href="../pt/exemplo-vendas/" hreflang="pt-BR" lang="pt-BR">PT</a></div>
+</header>
+
+<main>
+  <section class="wrap intro">
+    <h1>See your sales, targets and funnel on one page</h1>
+    <p>Choose a region to see how it did over the year. This is an interactive example with invented data, built for the web. Client projects are delivered in Power BI.</p>
+  </section>
+
+  <div class="wrap">
+    <div class="board" id="board">
+      <div class="bar-top"><span id="filter-label">Region</span><div class="filter" id="filter" role="group" aria-labelledby="filter-label"></div></div>
+      <h2 id="finding" aria-live="polite"></h2>
+      <p id="note"></p>
+      <noscript>Turn on JavaScript to see the dashboard.</noscript>
+      <div class="tiles" id="tiles"></div>
+      <div class="charts">
+        <section>
+          <h3 id="months-title">Monthly sales and target, in $ thousands</h3>
+          <div class="key"><span><i></i>Sales</span><span><b></b>Target</span></div>
+          <div class="months" id="months"></div>
+        </section>
+        <section>
+          <h3>Sales by region</h3>
+          <div class="key"><span><i></i>Sales</span><span><b></b>Target</span></div>
+          <div class="rows" id="regions"></div>
+        </section>
+        <section>
+          <h3>Sales funnel, number of opportunities</h3>
+          <div class="rows" id="funnel"></div>
+        </section>
+        <section>
+          <h3>Sales by product line</h3>
+          <div class="rows" id="lines"></div>
+        </section>
+      </div>
+      <details>
+        <summary>See the monthly numbers in a table</summary>
+        <table id="table"></table>
+      </details>
+      <div class="tip" id="tip" role="status" hidden></div>
+    </div>
+  </div>
+
+  <section class="wrap answers">
+    <div><h3>Are we on target?</h3><p>Sales and target side by side, for each month and region.</p></div>
+    <div><h3>Where are we losing deals?</h3><p>How many opportunities move from one stage to the next.</p></div>
+    <div><h3>What brings in the money?</h3><p>Sales by product line, in total or for each region.</p></div>
+  </section>
+
+  <section class="end">
+    <div class="wrap">
+      <h2>Want to see your own numbers like this?</h2>
+      <div>
+        <p>Tell us which sales questions you need to answer and where your data is today.</p>
+        <a class="mail" href="mailto:contact@benavianalytics.com">contact@benavianalytics.com</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Benavi Analytics</span><span>Services in English and Portuguese</span></div></footer>
+<script src="../assets/sales.js"></script>
+</body>
+</html>
