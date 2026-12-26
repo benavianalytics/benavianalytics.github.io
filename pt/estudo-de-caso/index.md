@@ -100,7 +100,7 @@ Melhor acompanhamento da mobilidade interna e mais clareza no plano de sucessão
 ### Análise de retenção e risco
 
 - **20,1% de turnover total**
-- **413 desligamentos no total**
+- **413 desligamentos no total** (efetivos, de abril de 2024 a fevereiro de 2025)
 - Tendência mensal de desligamentos voluntários e involuntários
 - Desligamentos por geração
 - Turnover por unidade de negócio

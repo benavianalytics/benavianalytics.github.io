@@ -100,7 +100,7 @@ Improved internal mobility tracking and strengthened succession pipeline transpa
 ### Retention & Risk Analytics
 
 - **20.1% Total Turnover**
-- **413 Total Terminations**
+- **413 Total Terminations** (permanent employees, April 2024 to February 2025)
 - Monthly Voluntary vs Involuntary Trend Analysis
 - Termination Breakdown by Generation
 - Business Unit-level turnover visibility
