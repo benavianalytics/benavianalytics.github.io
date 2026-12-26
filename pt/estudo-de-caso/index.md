@@ -2,10 +2,10 @@
 title: "Transformação da Inteligência de Pessoas"
 description: "Estudo de caso de People Analytics para lideranças"
 lang: pt-BR
-permalink: /pt/
+permalink: /pt/estudo-de-caso/
 ---
 
-[English](../) | **Português**
+[← Benavi Analytics](../) | [English](../../case-study/) | **Português**
 
 # 📊 Transformação da Inteligência de Pessoas
 ### Estudo de caso de People Analytics para lideranças
@@ -50,7 +50,7 @@ Um conjunto de dashboards executivos em Power BI, que integra os dados do sistem
 
 ## 1️⃣ Demografia e headcount
 
-![Dashboard de demografia](../1ff-pt.jpg)
+![Dashboard de demografia](../../1ff-pt.jpg)
 
 ### Principais indicadores
 
@@ -77,7 +77,7 @@ A liderança passou a entender as mudanças na composição da equipe e a identi
 
 ## 2️⃣ Mobilidade interna
 
-![Dashboard de movimentação de pessoas](../2ff-pt.jpg)
+![Dashboard de movimentação de pessoas](../../2ff-pt.jpg)
 
 ### Sinais de mobilidade e sucessão
 
@@ -95,7 +95,7 @@ Melhor acompanhamento da mobilidade interna e mais clareza no plano de sucessão
 
 ## 3️⃣ Turnover e retenção
 
-![Dashboard de turnover](../3ff-pt.jpg)
+![Dashboard de turnover](../../3ff-pt.jpg)
 
 ### Análise de retenção e risco
 

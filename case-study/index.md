@@ -1,4 +1,11 @@
-**English** | [Português](pt/)
+---
+title: "Workforce Intelligence Transformation"
+description: "Executive HR Analytics Case Study"
+lang: en
+permalink: /case-study/
+---
+
+[← Benavi Analytics](../) | **English** | [Português](../pt/estudo-de-caso/)
 
 
 # 📊 Workforce Intelligence Transformation  
@@ -44,7 +51,7 @@ Developed a multi-layered Power BI executive dashboard suite integrating HRIS da
 
 ## 1️⃣ Workforce Demographics & Headcount Intelligence
 
-![Demographics Dashboard](1ff.jpg)
+![Demographics Dashboard](../1ff.jpg)
 
 ### Key Executive Insights
 
@@ -70,7 +77,7 @@ Enabled leadership to understand workforce composition shifts and identify struc
 
 ## 2️⃣ Talent Mobility & Internal Movement
 
-![People Movement Dashboard](2ff.jpg)
+![People Movement Dashboard](../2ff.jpg)
 
 ### Mobility & Succession Signals
 
@@ -88,7 +95,7 @@ Improved internal mobility tracking and strengthened succession pipeline transpa
 
 ## 3️⃣ Turnover & Retention Intelligence
 
-![Turnover Dashboard](3ff.jpg)
+![Turnover Dashboard](../3ff.jpg)
 
 ### Retention & Risk Analytics
 
